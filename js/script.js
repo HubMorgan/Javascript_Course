@@ -16,3 +16,5 @@ console.log(`https://someurl.com/${category}/5`);
 
 const user = "Maxim";
 alert(`Hello, ${user}`);
+
+console.log(1);
